@@ -1,0 +1,30 @@
+{
+  "name": "test_simulation",
+  "geometry": {
+    "type": "rect",
+    "width": 500e-6,
+    "height": 200e-6,
+    "channelWidth": 100e-6
+  },
+  "fluid": {
+    "viscosity": 1e-3,
+    "density": 1000.0,
+    "inletVelocity": 1e-3
+  },
+  "electric": {
+    "enabled": true,
+    "voltage": 10.0,
+    "electrodePositions": []
+  },
+  "cells": {
+    "count": 20,
+    "diameter": 15.0,
+    "density": 1050.0,
+    "permittivity": 60.0
+  },
+  "simulation": {
+    "totalTime": 0.5,
+    "timeStep": 1e-4,
+    "gridResolution": 50
+  }
+}

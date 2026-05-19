@@ -1,0 +1,40 @@
+{
+  "experiments": [
+    {
+      "id": "e3d0e9c2-5fc8-479a-adfc-5a4b405c581f",
+      "name": "Binary Test",
+      "config": "{\"name\":\"Binary Test\",\"geometry\":{\"type\":\"rect\",\"width\":0.0005,\"height\":0.0002,\"channelWidth\":0.0001},\"fluid\":{\"viscosity\":0.001,\"density\":1000,\"inletVelocity\":0.001},\"electric\":{\"enabled\":false,\"voltage\":0,\"electrodePositions\":[]},\"cells\":{\"count\":10,\"diameter\":15,\"density\":1050,\"permittivity\":60},\"simulation\":{\"totalTime\":0.3,\"timeStep\":0.0001,\"gridResolution\":40}}",
+      "created_at": 1779166972303
+    },
+    {
+      "id": "76f1e8b0-2ce6-4be7-8d39-575fd6dcdb1b",
+      "name": "Binary API Test",
+      "config": "{\"name\":\"Binary API Test\",\"geometry\":{\"type\":\"rect\",\"width\":0.0005,\"height\":0.0002,\"channelWidth\":0.0001},\"fluid\":{\"viscosity\":0.001,\"density\":1000,\"inletVelocity\":0.001},\"electric\":{\"enabled\":false,\"voltage\":0,\"electrodePositions\":[]},\"cells\":{\"count\":20,\"diameter\":15,\"density\":1050,\"permittivity\":60},\"simulation\":{\"totalTime\":0.5,\"timeStep\":0.0001,\"gridResolution\":50}}",
+      "created_at": 1779167008837
+    }
+  ],
+  "tasks": [
+    {
+      "id": "37714233-cca2-4252-9495-59d5f0436b64",
+      "experiment_id": "e3d0e9c2-5fc8-479a-adfc-5a4b405c581f",
+      "status": "completed",
+      "progress": 100,
+      "hdf5_path": "/Users/kl/Documents/trae_projects/D5/web-server/data/sim_8f2c3ae6-4de4-4309-8229-e40b76752e2e.h5",
+      "created_at": 1779166972610,
+      "started_at": 1779166972610,
+      "completed_at": 1779166979148,
+      "error_message": null
+    },
+    {
+      "id": "9c94ba9b-bcb4-4920-ad5f-776165877cc2",
+      "experiment_id": "76f1e8b0-2ce6-4be7-8d39-575fd6dcdb1b",
+      "status": "completed",
+      "progress": 100,
+      "hdf5_path": "/Users/kl/Documents/trae_projects/D5/web-server/data/sim_35e0bc7a-406f-4c81-ad99-40b9c9846601.h5",
+      "created_at": 1779167009206,
+      "started_at": 1779167009206,
+      "completed_at": 1779167037725,
+      "error_message": null
+    }
+  ]
+}
